@@ -6,10 +6,10 @@
 //   DB_USER → usuario MySQL de cPanel
 //   DB_PASS → contraseña MySQL de cPanel
 // ─────────────────────────────────────────
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'dblibreria');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_HOST', 'sql106.infinityfree.com');
+define('DB_NAME', 'if0_41614883_db_libreria');
+define('DB_USER', 'if0_41614883');
+define('DB_PASS', 'Y9vS4I6vM1g');
 
 function getConexion(): PDO {
     static $pdo = null;

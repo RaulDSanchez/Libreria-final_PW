@@ -19,6 +19,7 @@ Portal web para consultar el catálogo de libros y autores de una librería
 * **JavaScript**: Lógica de busqueda en el cliente y validaciones.
 * **CSS3**: Estilos y personalizacion visual.
 
+---
 
 ## Tecnologías utilizadas
 
@@ -30,6 +31,7 @@ Portal web para consultar el catálogo de libros y autores de una librería
 - **JavaScript (Vanilla)** — buscador en tiempo real, validación de formulario
 - **CSS personalizado** — estilos adicionales
 
+---
 
 ## Estructura del proyecto
 
