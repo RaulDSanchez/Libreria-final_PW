@@ -153,7 +153,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <div class="info-icon"><i class="bi bi-geo-alt-fill"></i></div>
       <div>
         <div class="fw-semibold">Dirección</div>
-        <div class="text-muted small">Av. Principal #123, Ciudad, País</div>
+        <div class="text-muted small">Av. San Vicente, Santo Domingo, República Dominicana</div>
       </div>
     </div>
 
@@ -169,7 +169,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       <div class="info-icon"><i class="bi bi-envelope-fill"></i></div>
       <div>
         <div class="fw-semibold">Correo electrónico</div>
-        <div class="text-muted small">info@libreria-online.com</div>
+        <div class="text-muted small">info@libreria-PW.com</div>
       </div>
     </div>
 
